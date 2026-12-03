@@ -227,8 +227,11 @@
     on:MDCDialog:closed={unpeg}
     >
     <Title id="qrscan-title">
-      Сканирайте дигиталната монета (QR код) на добре известна
-      валута{#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN } или използвайте {DEFAULT_PEG_ABBR}{/if}
+      {#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN }
+        Сканирайте дигиталната монета (QR код) на добре известна валута или изберете {DEFAULT_PEG_ABBR}
+      {:else}
+        Сканирайте дигиталната монета (QR код) на добре известна валута
+      {/if}
     </Title>
     <Content id="qrscan-content">
       <QrScanner bind:hasFlash bind:result={coinUrl} {flashlightOn} />
