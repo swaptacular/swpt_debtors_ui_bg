@@ -226,7 +226,10 @@
     aria-describedby="qrscan-content"
     on:MDCDialog:closed={unpeg}
     >
-    <Title id="qrscan-title">Сканирайте дигиталната монета на добре известна валута (QR код)</Title>
+    <Title id="qrscan-title">
+      Сканирайте дигиталната монета (QR код) на добре известна
+      валута{#if DEFAULT_PEG_ABBR && DEFAULT_PEG_COIN } или използвайте {DEFAULT_PEG_ABBR}{/if}
+    </Title>
     <Content id="qrscan-content">
       <QrScanner bind:hasFlash bind:result={coinUrl} {flashlightOn} />
     </Content>
