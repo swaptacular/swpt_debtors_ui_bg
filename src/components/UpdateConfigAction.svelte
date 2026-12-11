@@ -35,7 +35,7 @@
     'валута и вероятно ще направи автоматичните обмени с нея невъзможни.'
   )
   const currencyChangeAlert = (
-    'Промяната на името на валутата, съкращението на валутата, делителя на единиците ' +
+    'Промяната на издателя на валутата, валутната единица, делителя на единиците ' +
     'или броя на показваните десетични знаци при валута, която вече се използва, '+
     'вероятно ще предизвика недоверие и може да разгневи потребителите на вашата валута.'
   )
@@ -230,7 +230,7 @@
               input$maxlength="40"
               bind:invalid={invalidCurrencyName}
               bind:value={debtorName}
-              label="Име на валутата"
+              label="Издател на валутата"
               >
               <svelte:fragment slot="trailingIcon">
                 {#if invalidCurrencyName}
@@ -254,7 +254,7 @@
               input$spellcheck="false"
               bind:invalid={invalidCurrencyAbbreviation}
               bind:value={unit}
-              label="Съкращение на валутата"
+              label="Валутна единица"
               >
               <svelte:fragment slot="trailingIcon">
                 {#if invalidCurrencyAbbreviation}
